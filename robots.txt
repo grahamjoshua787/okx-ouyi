@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://grahamjoshua787.github.io/okx-ouyi/sitemap.xml
